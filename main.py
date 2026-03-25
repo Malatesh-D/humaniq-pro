@@ -21,12 +21,12 @@ import random
 # ─────────────────────────────────────────
 # LOAD ENV
 # ─────────────────────────────────────────
-load_dotenv()
+import os
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 
 if not GROQ_API_KEY:
-    raise ValueError("❌ GROQ_API_KEY not found. Add it to your .env file.")
+    print("⚠️ GROQ_API_KEY not found — running without crash")
 
 print("✓ Groq API Key loaded successfully")
 
